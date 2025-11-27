@@ -100,6 +100,8 @@ export default function AIAutomationsCarousel() {
           >
             <Image
               src={project.image}
+              height={200}
+              width={400} 
               alt={project.title}
               className="w-full h-48 object-cover rounded-xl mb-4"
             />

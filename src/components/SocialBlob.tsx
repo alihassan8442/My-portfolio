@@ -119,31 +119,25 @@ export default function SocialBlob() {
         {[
           {
             icon: FaInstagram,
-            href: "https://www.instagram.com/mujtaba.tariq.184",
+            href: "https://www.instagram.com/ali_hassan8442?igsh=MTViNTEzb2Z6NWNlMw==",
             color: "text-pink-400",
             hoverColor: "text-pink-300",
           },
           {
             icon: FaGithub,
-            href: "https://github.com/MujtabaIT2002",
+            href: "https:github.com/alihassan8442",
             color: "text-gray-300",
             hoverColor: "text-white",
           },
           {
             icon: FaLinkedin,
-            href: "https://www.linkedin.com/in/mujtaba-tariq-97053b277",
+            href: "https://www.linkedin.com/in/ali-hassan-189756210",
             color: "text-blue-400",
             hoverColor: "text-blue-300",
           },
           {
-            icon: FaReddit,
-            href: "https://www.reddit.com/user/Mujjutariq",
-            color: "text-orange-400",
-            hoverColor: "text-orange-300",
-          },
-          {
             icon: SiGmail, // ✅ Gmail icon
-            href: "https://mail.google.com/mail/?view=cm&fs=1&to=Mujtabatariq01@gmail.com",
+            href: "https://mail.google.com/mail/?view=cm&fs=1&to=alihassan07356@gmail.com",
             color: "text-red-400",
             hoverColor: "text-red-300",
           },

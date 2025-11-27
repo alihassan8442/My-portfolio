@@ -18,7 +18,7 @@ export default function Navbar() {
     >
       {/* ✅ Download CV Button */}
       <a
-        href="Mujtaba_CV.pdf"
+        href="Ali CV.pdf"
         download
         className="px-4 py-2 bg-cyan-500/20 text-white rounded-lg font-medium 
                    border border-cyan-400/30 hover:bg-cyan-500/30 hover:scale-105 

@@ -22,8 +22,8 @@ const projects: Project[] = [
     category: "ai",
     description:
       "A fine-tuned Phi-3 Mini model using QLoRA to generate engaging ad copy, product descriptions, and social media captions efficiently.",
-    image: "Marketing_chatbot.jpg",
-    codeLink: "https://github.com/MujtabaIT2002/Marketing_bot",
+    image: "/Marketing_chatbot.jpg",
+    codeLink: "",
     demoLink: "",
     caseStudy: {
       overview:
@@ -42,8 +42,8 @@ const projects: Project[] = [
     category: "ai",
     description:
       "A deep learning web app that predicts protein antigenicity with 98.7% accuracy using UniRep embeddings and CNN-based models.",
-    image: "Protein_antigenecity.jpg",
-    codeLink: "https://github.com/MujtabaIT2002/ProteinSequence",
+    image: "/Protein_antigenecity.jpg",
+    codeLink: "",
     demoLink: "https://huggingface.co/spaces/Mujju2002/protein-antigenicity-predictor",
     caseStudy: {
       overview:
@@ -62,8 +62,8 @@ const projects: Project[] = [
   category: "ai",
   description:
     "An AI automation tool that generates, stylizes, and uploads Instagram posts with captions and hashtags automatically — currently powering a live account.",
-  image: "Solace.jpg",
-  codeLink: "https://github.com/MujtabaIT2002/solace-pixel",
+  image: "/Solace.jpg",
+  codeLink: "",
   demoLink: "https://www.instagram.com/solace.in.pixel/",
   caseStudy: {
     overview:
@@ -90,8 +90,8 @@ const projects: Project[] = [
     category: "ai",
     description:
       "A Playwright-based automation that extracts structured data from Daraz for research and market analysis.",
-    image: "Scrapper.jpg",
-    codeLink: "https://github.com/MujtabaIT2002/terminal_based_daraz_scrappe",
+    image: "/Scrapper.jpg",
+    codeLink: "",
     demoLink: "",
     caseStudy: {
       overview:
@@ -111,8 +111,8 @@ const projects: Project[] = [
     category: "fullstack",
     description:
       "A responsive React-based blog platform allowing users to create, edit, and delete posts in real time.",
-    image: "Blog_app.jpg",
-    codeLink: "https://github.com/MujtabaIT2002/BlogApp-React",
+    image: "/Blog_app.jpg",
+    codeLink: "",
     demoLink: "https://blog-app-react-nine.vercel.app",
     caseStudy: {
       overview:
@@ -131,8 +131,8 @@ const projects: Project[] = [
     category: "fullstack",
     description:
       "A responsive weather dashboard built with React that fetches real-time weather data via API.",
-    image: "Weather_app.jpg",
-    codeLink: "https://github.com/MujtabaIT2002/weather-app",
+    image: "/Weather_app.jpg",
+    codeLink: "",
     demoLink: "https://dep-task-4.vercel.app",
     caseStudy: {
       overview:
@@ -151,8 +151,8 @@ const projects: Project[] = [
     category: "fullstack",
     description:
       "A MERN-based fitness tracker with authentication, workout logs, and progress visualization.",
-    image: "Fitness_app.jpg",
-    codeLink: "https://github.com/MujtabaIT2002/Fitness_frontend",
+    image: "/Fitness_app.jpg",
+    codeLink: "",
     demoLink: "https://fitness-frontend-indol.vercel.app",
     caseStudy: {
       overview:
@@ -171,8 +171,8 @@ const projects: Project[] = [
     category: "fullstack",
     description:
       "A modern, responsive software company website template with a corporate design and fluid navigation.",
-    image: "MacroSoar.jpg",
-    codeLink: "https://github.com/MujtabaIT2002/software-company-template",
+    image: "/MacroSoar.jpg",
+    codeLink: "",
     demoLink: "https://software-company-template.vercel.app",
     caseStudy: {
       overview:
@@ -191,8 +191,8 @@ const projects: Project[] = [
     category: "ai",
     description:
       "An intelligent real estate system integrating web development and ML for property cost estimation and recommendations.",
-    image: "Smart_construction.jpg",
-    codeLink: "https://github.com/MujtabaIT2002/Smart_Construction_Model",
+    image: "/Smart_construction.jpg",
+    codeLink: "",
     demoLink: "https://www.youtube.com/watch?v=QcEYbaHG06I",
     caseStudy: {
       overview:
@@ -218,8 +218,8 @@ const projects: Project[] = [
     category: "fullstack",
     description:
       "A fullstack web interface for the Smart Construction Model, enabling real-time property analytics and AI integration.",
-    image: "Smart_construction.jpg",
-    codeLink: "https://github.com/MujtabaIT2002/Smart_Construction_Model",
+    image: "/Smart_construction.jpg",
+    codeLink: "",
     demoLink: "https://www.youtube.com/watch?v=QcEYbaHG06I",
     caseStudy: {
       overview:
