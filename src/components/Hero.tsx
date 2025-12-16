@@ -55,7 +55,6 @@ export default function Hero() {
             Web Apps | APIs | Databases
           </p>
 
-          {/* Glow Line (Desktop Only) */}
           {isDesktop && (
             <div
               className={`mt-3 h-[2px] w-12 mx-auto bg-gradient-to-r from-teal-400 to-cyan-400 rounded-full transition-all duration-500 ${
@@ -82,13 +81,9 @@ export default function Hero() {
           <Image
             src="/profile.png"
             alt="Profile"
-            width={220}
-            height={220}
+            width={150}
+            height={150}
             className="rounded-full shadow-2xl object-cover sm:w-[250px] sm:h-[250px] md:w-[280px] md:h-[280px] lg:w-[320px] lg:h-[320px] xl:w-[350px] xl:h-[350px]"
-            style={{
-              zIndex: 30,
-              transition: "transform 0.7s ease, opacity 0.7s ease",
-            }}
           />
         </div>
       </div>
@@ -107,10 +102,11 @@ export default function Hero() {
             : "lg:w-1/2 opacity-100"
         }`}
       >
+        {/* ✅ LEFT PADDING ADDED HERE */}
         <div
           onMouseEnter={() => isDesktop && setHovered("right")}
           onMouseLeave={() => isDesktop && setHovered(null)}
-          className={`text-center px-4 transition-all duration-700 transform 
+          className={`text-center pr-4 pl-12 lg:pl-20 transition-all duration-700 transform 
           ${
             hovered === "right"
               ? "scale-110 opacity-100"
@@ -126,7 +122,6 @@ export default function Hero() {
             ML Models | Scripts | Bots
           </p>
 
-          {/* Glow Line */}
           {isDesktop && (
             <div
               className={`mt-3 h-[2px] w-12 mx-auto bg-gradient-to-r from-purple-400 to-pink-400 rounded-full transition-all duration-500 ${
